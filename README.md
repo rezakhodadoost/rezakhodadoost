@@ -1,31 +1,84 @@
-<div align="center">
+<h1 align="center">Hi, I'm Reza 👋</h1>
 
-# Reza Khodadoost Tohidi
+<p align="center">
+  <img src=https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Backend+Developer;Building+Scalable+Systems />
+</p>
 
-### Backend Developer · Python & Django
-
-Building reliable systems, clean APIs, and software that scales.
-
-<br />
-
-<a href="https://www.linkedin.com/in/reza-khodadoost-tohidi-693640368/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:rezakhodadoosttohidi@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/rezakhodadoost">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-</div>
+<p align="center">
+  🚀 <b>Passionate about building robust backend architecture and solving complex real-world problems through efficient code.</b>
+</p>
 
 ---
 
-## `whoami`
-```python
-class Reza:
-role = "Backend Developer"
-focus = ["Python", "Django", "REST APIs", "PostgreSQL"]
-currently_learning = ["Docker", "System Design", "AI Integration"]
-open_to = ["Open Source", "Collaboration", "Backend Opportunities"]
+### 👨‍💻 About Me
+
+I am a **Backend Developer** focused on creati efficient, scalable, and maintainable server-side applications. I love diving deep into how things work under the hood and optimizing performance.
+
+* � **Currently working on:** Enhancing my expertise in **AI Integration** and **Cloud-Native Development**.
+* 🌱 **Learning Path:** Deep diving into *Docker**, **Django REST Framework (DRF)**, and **System Design**.
+* 💬 *Ask me about:** Python, Django, PostgreSQL, and Web Technologies.
+* 🤝 *Collaboration:** I'm open to contributing to Open Source projects and exciting backend opportunities.
+* 📫 **Get in touch:** [rezakhodadoosttohidi@gmai.com](mailto:rezakhodadoosttohidi@gmail.com)
+
+---
+
+### 🛠 Tech Stack
+
+### **Languages & Frameworks**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django,js,html,css,bootstrap" />
+</p>
+
+#### **Databases & DevOps**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,docker,linux,git,github,postman" />
+</p>
+
+#### **Specialized Tools**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=opencv" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats-sigma-five.vercel.app/api?username=rezakhodadoost&show_icons=true&theme=radical&hide_border=true&count_private=true"
+    alt="GitHub Stats"
+    width="49%"
+  />
+  <img
+    src="https://streak-stats.demolab.com?user=rezakhodadoost&theme=radical&hide_border=true"
+    alt="GitHub Streak"
+    width="49%"
+  />
+</p>
+---
+
+### 📬 Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/reza-khodadoost-tohidi-693640368/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/rezakhodadoost" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rezakhodadoost/rezakhodadoost/output/github-snake-dark.svg" alt="Snake animation" />
+</p>
+
+<p align="center">
+  <i>"Turning great ideas into reality through code."</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rezakhodadoost&color=blue" alt="visitor count" />
+</p>
+ اپدیت شده این بده مار بردار ساده بده ولی خوشگل شکیل

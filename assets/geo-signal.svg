@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="28" viewBox="0 0 212 28" role="img" aria-labelledby="title">
+  <title id="title">Geospatial signal: three connected observation points</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: trace 2.3s ease-out 1 both; }
+      @keyframes trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    }
+  </style>
+  <path d="M8 14H44L58 7 83 20 106 14 129 8 154 21 168 14H204" fill="none" stroke="#718e96" stroke-opacity=".4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path class="signal" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" d="M8 14H44L58 7 83 20 106 14 129 8 154 21 168 14H204" fill="none" stroke="#36b499" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#36b499" stroke="#164c49" stroke-width="1">
+    <circle cx="8" cy="14" r="2.6"/><circle cx="106" cy="14" r="3.6"/><circle cx="204" cy="14" r="2.6"/>
+  </g>
+</svg>

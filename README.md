@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/geo-signal.svg" width="180" alt="Geospatial signal" />
+  <img src="./assets/geo-signal.svg" width="100%" alt="Geospatial pulse" />
 </p>
 
 ## About

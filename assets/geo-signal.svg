@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="58" viewBox="0 0 1120 58" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="24" viewBox="0 0 1120 24" role="img" aria-labelledby="title desc">
   <title id="title">Geospatial pulse</title>
   <desc id="desc">A full-width mint and teal pulse trace, drawn once.</desc>
   <defs>
@@ -10,7 +10,7 @@
       <stop offset="1" stop-color="#478580" stop-opacity=".6"/>
     </linearGradient>
     <filter id="glow" x="-2%" width="104%" y="-45%" height="190%">
-      <feGaussianBlur stdDeviation="2.2"/>
+      <feGaussianBlur stdDeviation="1.1"/>
     </filter>
   </defs>
   <style>
@@ -19,11 +19,11 @@
       @keyframes pulse-in { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
     }
   </style>
-  <path d="M5 29H1115" stroke="#7a969c" stroke-opacity=".14" stroke-width="1.2" stroke-dasharray="2 6"/>
-  <path d="M5 29 H147 L158 25 170 34 181 29 H247 L257 29 270 18 280 29 H308 L321 29 333 37 347 9 361 49 376 29 389 29 400 23 412 29 H531 L544 25 556 34 568 29 H650 L662 29 675 18 685 29 H718 L730 29 745 37 760 6 777 51 792 29 809 29 820 20 832 29 H946 L960 26 972 34 985 29 H1115" fill="none" stroke="#598f8e" stroke-width="1.3" stroke-opacity=".22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5 12H1115" stroke="#7a969c" stroke-opacity=".14" stroke-width="1.2" stroke-dasharray="2 6"/>
+  <path d="M5 12 H147 L158 11 170 14 181 12 H247 L257 12 270 8 280 12 H308 L321 12 333 15 347 4 361 20 376 12 389 12 400 10 412 12 H531 L544 11 556 14 568 12 H650 L662 12 675 8 685 12 H718 L730 12 745 15 760 3 777 21 792 12 809 12 820 9 832 12 H946 L960 11 972 14 985 12 H1115" fill="none" stroke="#598f8e" stroke-width=".8" stroke-opacity=".22" stroke-linecap="round" stroke-linejoin="round"/>
   <g fill="none" stroke="url(#signal)" stroke-linejoin="round" stroke-linecap="round">
-    <path class="trace" d="M5 29 H147 L158 25 170 34 181 29 H247 L257 29 270 18 280 29 H308 L321 29 333 37 347 9 361 49 376 29 389 29 400 23 412 29 H531 L544 25 556 34 568 29 H650 L662 29 675 18 685 29 H718 L730 29 745 37 760 6 777 51 792 29 809 29 820 20 832 29 H946 L960 26 972 34 985 29 H1115" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" stroke-width="4.2" opacity=".4" filter="url(#glow)"/>
-    <path class="trace" d="M5 29 H147 L158 25 170 34 181 29 H247 L257 29 270 18 280 29 H308 L321 29 333 37 347 9 361 49 376 29 389 29 400 23 412 29 H531 L544 25 556 34 568 29 H650 L662 29 675 18 685 29 H718 L730 29 745 37 760 6 777 51 792 29 809 29 820 20 832 29 H946 L960 26 972 34 985 29 H1115" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" stroke-width="2.15"/>
+    <path class="trace" d="M5 12 H147 L158 11 170 14 181 12 H247 L257 12 270 8 280 12 H308 L321 12 333 15 347 4 361 20 376 12 389 12 400 10 412 12 H531 L544 11 556 14 568 12 H650 L662 12 675 8 685 12 H718 L730 12 745 15 760 3 777 21 792 12 809 12 820 9 832 12 H946 L960 11 972 14 985 12 H1115" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" stroke-width="2.2" opacity=".4" filter="url(#glow)"/>
+    <path class="trace" d="M5 12 H147 L158 11 170 14 181 12 H247 L257 12 270 8 280 12 H308 L321 12 333 15 347 4 361 20 376 12 389 12 400 10 412 12 H531 L544 11 556 14 568 12 H650 L662 12 675 8 685 12 H718 L730 12 745 15 760 3 777 21 792 12 809 12 820 9 832 12 H946 L960 11 972 14 985 12 H1115" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" stroke-width="1.25"/>
   </g>
-  <g fill="#298d85"><circle cx="5" cy="29" r="2.4"/><circle cx="1115" cy="29" r="2.4"/></g>
+  <g fill="#298d85"><circle cx="5" cy="12" r="1.6"/><circle cx="1115" cy="12" r="1.6"/></g>
 </svg>

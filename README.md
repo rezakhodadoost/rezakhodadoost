@@ -8,10 +8,6 @@
   <a href="mailto:rezakhodadoosttohidi@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <img src="./assets/geo-signal.svg" width="100%" alt="Geospatial pulse" />
-</p>
-
 ## About
 
 Python backend developer and Surveying Engineering undergraduate at **Shahid Beheshti University**.
